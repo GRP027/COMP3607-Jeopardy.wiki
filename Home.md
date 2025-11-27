@@ -1,13 +1,11 @@
-# Welcome to the COMP3607-Jeopardy wiki!
+# Welcome to Group 27's Jeopardy Wiki for COMP3607!
 
 ***
 
-### Nice to see you, kind Miss.
-### Nice to see you, kind Sir.
-
 ## This is the official GitHub Wiki for Group 27's Group Project.
 
-# GROUP 27 JEOPARDY PROJECT - COMP3607 S01 2025/2026
+### Nice to see you, kind Miss.
+### Nice to see you, kind Sir.
 
 --------------------------------------------------------------
 MEMBERS:
