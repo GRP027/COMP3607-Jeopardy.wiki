@@ -1,8 +1,8 @@
 # Multi-Player Jeopardy Game
 
+- Class Diagram
 - Home
 - Design Patterns
-- Class Diagram
 - Game Implementation
   - Instructions
   - File Format Details
