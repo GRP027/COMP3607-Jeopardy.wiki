@@ -1,0 +1,1 @@
+The diagram below provides a simplified overview of the main structure of the game.
