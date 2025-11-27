@@ -9,10 +9,10 @@ Group 27 is comprised of the following members: Calliste Charles, Aaron Payne an
 Course: COMP3607 (Object Oriented Programming II)
 MEMBERS:
 
--Aaron Payne | 816009846
--Calliste Charles | 816036888
--Reshon Nelson | 816041070
--Team: Aaron Payne (816009846)
+Aaron Payne | 816009846
+Calliste Charles | 816036888
+Reshon Nelson | 816041070
+Team: Aaron Payne (816009846)
 
 The Multi-Player Jeopardy Game is a Java-based application that simulates the structure and flow of a Jeopardy-style trivia game. It supports one to four players on a single device and loads question data from CSV, JSON, or XML files. During gameplay, all user interactions are recorded in a process-mining log, and at the end of the game, a detailed summary report is generated in PDF, TXT, or DOCX format.
 
