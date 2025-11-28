@@ -16,7 +16,11 @@ The **Factory pattern** is applied with `QuestionLoaderFactory`, which creates s
 ## The Controller Pattern
 Finally, the **Controller pattern** is implemented in the `GameController`, which mediates between the user interface, the `Game`, the `ScoringStrategy`, and the `QuestionLoader`. This separation ensures that user interaction logic is distinct from core game logic, improving maintainability and clarity.
 
-Overall, these patterns together provide a modular and extensible architecture, promote clear separation of concerns, and make it easier to extend or modify system behavior, such as scoring rules, logging, or question loading, without affecting other components.
+Overall, the combination of these four patterns create a functional program that adheres to SOLID Principles. These patterns together provide a modular and extensible architecture, promote clear separation of concerns, and make it easier to extend or modify system behavior, such as scoring rules, logging, or question loading, without affecting other components. That leads us to segue into the next section of this Wiki. 
+
+<p align="center">⬇️</p>
+
+
 
 ***
 
