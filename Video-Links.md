@@ -14,7 +14,7 @@ The reflection video serves to:
 
 ## Demo Video
 The demo video provides a complete walkthrough of the Multi-Player Jeopardy Game, highlighting gameplay, reporting features, and logging functionality. It is intended to showcase the working system and demonstrate that all core project requirements have been implemented.<br>
-Purpose <br>
+## Purpose <br>
 The demo video serves to:
 * Demonstrate the full gameplay experience, including turn-based question selection and scoring.
 * Show how summary reports are generated in PDF, TXT, and DOCX formats.
