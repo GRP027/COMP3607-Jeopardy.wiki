@@ -23,4 +23,4 @@ The reflection video serves to:
 * Reflect on the aspects the team was grateful for, including learning outcomes, teamwork, and group achievements.
 
 ## Link to the Reflection Video:
-[Reflect Video on YouTube](url)
+[Reflect Video on YouTube](https://youtu.be/KB0adk3ugvc)
